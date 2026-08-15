@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Minimal ASLLRP / NCSLGR SignStream XML for exercising the adapter offline.
+  Structure follows the published format description: a coding scheme defining
+  fields, then utterances containing segments, tracks and A elements.
+
+  Times are QuickTime timecodes in milliseconds. Corpus video runs at 30 fps,
+  so frame number is seconds times 30.
+
+  A structural fixture, not real ASL data: the glosses are plausible and the
+  timings are invented.
+
+  Inspect it with the "fields" subcommand of scripts/prepare_dataset.py, then
+  convert it with the "asllrp" subcommand. Flag examples are omitted here
+  because a double hyphen cannot appear inside an XML comment.
+-->
+<SIGNSTREAM-DATABASE>
+  <CODING-SCHEME>
+    <FIELD ID="f1" NAME="main gloss"/>
+    <FIELD ID="f2" NAME="English translation"/>
+    <FIELD ID="f3" NAME="eye brows">
+      <VALUE ID="v1" NAME="raised"/>
+      <VALUE ID="v2" NAME="lowered"/>
+    </FIELD>
+  </CODING-SCHEME>
+
+  <MEDIA-FILES>
+    <MEDIA-FILE NAME="sample_front.mov"/>
+  </MEDIA-FILES>
+
+  <UTTERANCES>
+    <UTTERANCE ID="u1">
+      <SEGMENT ID="s1">
+        <TRACK FID="f1">
+          <A S="500" E="1050">TRAIN</A>
+          <A S="1080" E="1610">GO-TO</A>
+          <A S="1650" E="2300">fs-BOSTON</A>
+        </TRACK>
+        <TRACK FID="f2">
+          <A S="500" E="2300">The train goes to Boston.</A>
+        </TRACK>
+        <TRACK FID="f3">
+          <A S="1650" E="2300" VID="v1"/>
+        </TRACK>
+      </SEGMENT>
+    </UTTERANCE>
+
+    <UTTERANCE ID="u2">
+      <SEGMENT ID="s2">
+        <TRACK FID="f1">
+          <A S="3000" E="3520">LATE</A>
+          <A S="3560" E="4010">FIFTEEN</A>
+          <A S="4050" E="4600">MINUTE</A>
+        </TRACK>
+        <TRACK FID="f2">
+          <A S="3000" E="4600">It is fifteen minutes late.</A>
+        </TRACK>
+      </SEGMENT>
+    </UTTERANCE>
+  </UTTERANCES>
+</SIGNSTREAM-DATABASE>

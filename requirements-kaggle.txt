@@ -1,0 +1,8 @@
+# Kaggle GPU images already ship torch, numpy and pandas, so nothing normally
+# needs installing there; adding src/ to sys.path is enough. Verify first:
+#     import torch; print(torch.__version__, torch.cuda.is_available())
+#
+# Install only if the preflight cell reports a version below the floor:
+#     pip install -q -r requirements-kaggle.txt
+
+torch>=2.2

@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Model artefacts belong in Kaggle output or a release, never in git.
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.history.json
+
+# Corpora. Most sign language corpora are licensed for academic use under
+# terms that forbid redistribution, Mediapi-RGB among them. Keep them out of
+# git, and check the licence before uploading to Kaggle as a public dataset.
+# Private datasets are fine.
+data/corpora/
+data/processed/
+*.eaf.bak
+*.mp4
+*.mov
+
+# Run outputs
+runs/
+out/
+*.jsonl.out
+emissions*.jsonl
+
+# Packaging
+kaggle_upload/
+mumu-src.zip
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Local tool settings (shared .claude/settings.json may be committed;
+# the .local. variant is per-machine and must not be)
+.claude/settings.local.json*

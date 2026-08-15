@@ -1,0 +1,84 @@
+{
+  "_readme": [
+    "Illustrative scaffolding, not validated LSF. These entries exist so the",
+    "pipeline runs end to end. Glosses are uppercase labels and do not encode",
+    "the spatial or non-manual grammar that carries much of LSF's meaning.",
+    "Build the real lexicon with a Deaf LSF consultant, one domain at a time,",
+    "recording measured durations in 'duration' as clips are filmed.",
+    "'kind' drives compression: only filler and transition may be dropped",
+    "losslessly."
+  ],
+  "domain": "railway station announcements (sample)",
+  "entries": {
+    "le": { "gloss": "LE", "kind": "function" },
+    "la": { "gloss": "LA", "kind": "function" },
+    "les": { "gloss": "LES", "kind": "function" },
+    "un": { "gloss": "UN", "kind": "function" },
+    "une": { "gloss": "UNE", "kind": "function" },
+    "de": { "gloss": "DE", "kind": "function" },
+    "du": { "gloss": "DU", "kind": "function" },
+    "des": { "gloss": "DES", "kind": "function" },
+    "en": { "gloss": "EN", "kind": "function" },
+    "est": { "gloss": "ETRE", "kind": "function" },
+    "sera": { "gloss": "FUTUR", "kind": "function" },
+    "va": { "gloss": "ALLER", "kind": "function" },
+
+    "et": { "gloss": "ET", "kind": "transition" },
+    "donc": { "gloss": "DONC", "kind": "transition" },
+    "alors": { "gloss": "ALORS", "kind": "transition" },
+    "ensuite": { "gloss": "ENSUITE", "kind": "transition" },
+    "aussi": { "gloss": "AUSSI", "kind": "transition" },
+    "enfin": { "gloss": "ENFIN", "kind": "transition" },
+
+    "euh": { "gloss": "", "kind": "filler" },
+    "hum": { "gloss": "", "kind": "filler" },
+    "voila": { "gloss": "VOILA", "kind": "filler" },
+    "bon": { "gloss": "BON", "kind": "filler" },
+
+    "bonjour": { "gloss": "BONJOUR", "kind": "content", "duration": 0.62 },
+    "mesdames et messieurs": {
+      "gloss": "PUBLIC",
+      "kind": "content",
+      "duration": 0.9,
+      "notes": "single address sign, not three words"
+    },
+    "attention": { "gloss": "ATTENTION", "kind": "content", "duration": 0.7 },
+    "train": { "gloss": "TRAIN", "kind": "content", "duration": 0.55 },
+    "a destination de": {
+      "gloss": "DIRECTION",
+      "kind": "content",
+      "duration": 0.75,
+      "notes": "one directional sign; splitting this inflates the sign count"
+    },
+    "en provenance de": { "gloss": "VENIR-DE", "kind": "content", "duration": 0.8 },
+    "depart": { "gloss": "PARTIR", "kind": "content", "duration": 0.6 },
+    "arrivee": { "gloss": "ARRIVER", "kind": "content", "duration": 0.6 },
+    "voie": { "gloss": "VOIE", "kind": "content", "duration": 0.5 },
+    "quai": { "gloss": "QUAI", "kind": "content", "duration": 0.5 },
+    "retard": { "gloss": "RETARD", "kind": "content", "duration": 0.65 },
+    "retarde": { "gloss": "RETARD", "kind": "content", "duration": 0.65 },
+    "pour": { "gloss": "POUR", "kind": "function" },
+    "minutes": { "gloss": "MINUTE", "kind": "content", "duration": 0.45 },
+    "heures": { "gloss": "HEURE", "kind": "content", "duration": 0.45 },
+    "supprime": { "gloss": "ANNULE", "kind": "content", "duration": 0.7 },
+    "annule": { "gloss": "ANNULE", "kind": "content", "duration": 0.7 },
+    "modifie": { "gloss": "CHANGER", "kind": "content", "duration": 0.65 },
+    "eloignez-vous": { "gloss": "RECULER", "kind": "content", "duration": 0.8 },
+    "bordure": { "gloss": "BORD", "kind": "content", "duration": 0.55 },
+    "merci": { "gloss": "MERCI", "kind": "content", "duration": 0.55 },
+    "excusez-nous": { "gloss": "EXCUSER", "kind": "content", "duration": 0.7 },
+    "gene": { "gloss": "DERANGEMENT", "kind": "content", "duration": 0.75 },
+    "occasionnee": { "gloss": "CAUSER", "kind": "content", "duration": 0.6 },
+
+    "lyon": { "gloss": "LYON", "kind": "content", "duration": 0.6 },
+    "paris": { "gloss": "PARIS", "kind": "content", "duration": 0.55 },
+    "marseille": { "gloss": "MARSEILLE", "kind": "content", "duration": 0.65 },
+
+    "deux": { "gloss": "2", "kind": "content", "duration": 0.35 },
+    "trois": { "gloss": "3", "kind": "content", "duration": 0.35 },
+    "cinq": { "gloss": "5", "kind": "content", "duration": 0.35 },
+    "dix": { "gloss": "10", "kind": "content", "duration": 0.35 },
+    "quinze": { "gloss": "15", "kind": "content", "duration": 0.4 },
+    "vingt": { "gloss": "20", "kind": "content", "duration": 0.4 }
+  }
+}

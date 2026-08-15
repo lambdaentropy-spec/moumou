@@ -1,0 +1,127 @@
+{
+  "_readme": [
+    "Illustrative scaffolding, not validated ASL. These entries exist so the",
+    "pipeline runs end to end. Glosses are uppercase labels and do not encode",
+    "the spatial grammar, classifiers, role shift or non-manual marking that",
+    "carry much of ASL's meaning.",
+    "Build the real lexicon with a Deaf ASL consultant, one domain at a time,",
+    "recording measured durations in 'duration' as clips are filmed.",
+    "'kind' drives compression: only filler and transition may be dropped",
+    "losslessly.",
+    "An empty gloss means 'recognised, deliberately not signed'. English",
+    "articles and the copula have no ASL equivalent, so they map to nothing",
+    "rather than to an invented sign.",
+    "'fs-' marks a fingerspelled item, costing roughly 0.2s per letter plus",
+    "onset, which is why place names dominate the duration budget."
+  ],
+  "domain": "railway / transit announcements (sample)",
+  "language": "English to ASL gloss",
+  "entries": {
+    "the": { "gloss": "", "kind": "function", "notes": "no ASL article" },
+    "a": { "gloss": "", "kind": "function", "notes": "no ASL article" },
+    "an": { "gloss": "", "kind": "function", "notes": "no ASL article" },
+    "is": { "gloss": "", "kind": "function", "notes": "no ASL copula" },
+    "are": { "gloss": "", "kind": "function", "notes": "no ASL copula" },
+    "be": { "gloss": "", "kind": "function" },
+    "by": { "gloss": "", "kind": "function" },
+    "at": { "gloss": "", "kind": "function", "notes": "carried by spatial placement" },
+    "of": { "gloss": "", "kind": "function" },
+    "we": { "gloss": "WE", "kind": "function", "duration": 0.3 },
+    "will": { "gloss": "FUTURE", "kind": "function", "duration": 0.35 },
+
+    "to": {
+      "gloss": "GO-TO",
+      "kind": "function",
+      "duration": 0.45,
+      "notes": "directional verb, not a preposition; agrees with locations in space"
+    },
+    "from": {
+      "gloss": "FROM",
+      "kind": "function",
+      "duration": 0.45,
+      "notes": "also directional; the sign moves between established locations"
+    },
+    "for": { "gloss": "FOR", "kind": "function", "duration": 0.35 },
+
+    "and": { "gloss": "", "kind": "transition", "notes": "usually a pause, not a sign" },
+    "so": { "gloss": "SO", "kind": "transition", "duration": 0.4 },
+    "then": { "gloss": "THEN", "kind": "transition", "duration": 0.4 },
+    "also": { "gloss": "ALSO", "kind": "transition", "duration": 0.45 },
+    "now": { "gloss": "NOW", "kind": "transition", "duration": 0.4 },
+    "please": { "gloss": "PLEASE", "kind": "transition", "duration": 0.5 },
+
+    "uh": { "gloss": "", "kind": "filler" },
+    "um": { "gloss": "", "kind": "filler" },
+    "er": { "gloss": "", "kind": "filler" },
+    "you know": { "gloss": "", "kind": "filler" },
+
+    "good morning": { "gloss": "MORNING", "kind": "content", "duration": 0.6 },
+    "good afternoon": { "gloss": "AFTERNOON", "kind": "content", "duration": 0.6 },
+    "hello": { "gloss": "HELLO", "kind": "content", "duration": 0.45 },
+    "ladies and gentlemen": {
+      "gloss": "EVERYONE",
+      "kind": "content",
+      "duration": 0.85,
+      "notes": "one sweeping address sign, not three words"
+    },
+    "attention": { "gloss": "ATTENTION", "kind": "content", "duration": 0.65 },
+
+    "train": { "gloss": "TRAIN", "kind": "content", "duration": 0.55 },
+    "bus": { "gloss": "BUS", "kind": "content", "duration": 0.5 },
+    "departing": { "gloss": "LEAVE", "kind": "content", "duration": 0.55 },
+    "departure": { "gloss": "LEAVE", "kind": "content", "duration": 0.55 },
+    "leaving": { "gloss": "LEAVE", "kind": "content", "duration": 0.55 },
+    "arriving": { "gloss": "ARRIVE", "kind": "content", "duration": 0.6 },
+    "arrival": { "gloss": "ARRIVE", "kind": "content", "duration": 0.6 },
+    "track": { "gloss": "TRACK", "kind": "content", "duration": 0.5 },
+    "platform": { "gloss": "PLATFORM", "kind": "content", "duration": 0.55 },
+    "edge": { "gloss": "EDGE", "kind": "content", "duration": 0.5 },
+    "stand back": {
+      "gloss": "STAND-BACK",
+      "kind": "content",
+      "duration": 0.8,
+      "notes": "single directional sign with a body-shift non-manual"
+    },
+
+    "delayed": { "gloss": "LATE", "kind": "content", "duration": 0.5 },
+    "delay": { "gloss": "LATE", "kind": "content", "duration": 0.5 },
+    "late": { "gloss": "LATE", "kind": "content", "duration": 0.5 },
+    "cancelled": { "gloss": "CANCEL", "kind": "content", "duration": 0.6 },
+    "canceled": { "gloss": "CANCEL", "kind": "content", "duration": 0.6 },
+    "changed": { "gloss": "CHANGE", "kind": "content", "duration": 0.55 },
+    "minutes": { "gloss": "MINUTE", "kind": "content", "duration": 0.45 },
+    "minute": { "gloss": "MINUTE", "kind": "content", "duration": 0.45 },
+    "hours": { "gloss": "HOUR", "kind": "content", "duration": 0.45 },
+    "hour": { "gloss": "HOUR", "kind": "content", "duration": 0.45 },
+
+    "thank you": { "gloss": "THANK-YOU", "kind": "content", "duration": 0.55 },
+    "thanks": { "gloss": "THANK-YOU", "kind": "content", "duration": 0.55 },
+    "sorry": { "gloss": "SORRY", "kind": "content", "duration": 0.5 },
+    "apologise": { "gloss": "SORRY", "kind": "content", "duration": 0.5 },
+    "apologize": { "gloss": "SORRY", "kind": "content", "duration": 0.5 },
+    "inconvenience": {
+      "gloss": "TROUBLE",
+      "kind": "content",
+      "duration": 0.65,
+      "notes": "SORRY TROUBLE is the idiomatic pairing"
+    },
+
+    "boston": { "gloss": "fs-BOSTON", "kind": "content", "duration": 1.0 },
+    "chicago": {
+      "gloss": "CHICAGO",
+      "kind": "content",
+      "duration": 0.6,
+      "notes": "has a lexical sign; do not fingerspell it"
+    },
+    "new york": { "gloss": "NEW-YORK", "kind": "content", "duration": 0.6 },
+    "washington": { "gloss": "WASHINGTON", "kind": "content", "duration": 0.6 },
+
+    "one": { "gloss": "1", "kind": "content", "duration": 0.3 },
+    "two": { "gloss": "2", "kind": "content", "duration": 0.3 },
+    "three": { "gloss": "3", "kind": "content", "duration": 0.3 },
+    "five": { "gloss": "5", "kind": "content", "duration": 0.3 },
+    "ten": { "gloss": "10", "kind": "content", "duration": 0.35 },
+    "fifteen": { "gloss": "15", "kind": "content", "duration": 0.4 },
+    "twenty": { "gloss": "20", "kind": "content", "duration": 0.4 }
+  }
+}

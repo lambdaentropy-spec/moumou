@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mumu"
+version = "0.1.0"
+description = "A foundation for latency-aware speech-to-sign-language pipelines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+# The core pipeline runs with no third-party dependencies at all.
+# These extras unlock the research slots, not the skeleton.
+learn = ["torch>=2.2"]
+asr = ["faster-whisper>=1.0"]
+dev = ["pytest>=8", "mypy>=1.8"]
+
+[project.scripts]
+mumu = "mumu.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.10"
+packages = ["mumu"]
+ignore_missing_imports = true

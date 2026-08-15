@@ -1,0 +1,15 @@
+# Timed transcript of a railway station announcement, French source.
+# One JSON object per line. Give either an explicit "end", or a "rate" in
+# words/second, in which case timings are distributed across the tokens.
+# Run with --lexicon data/lexicon.fr-lsf.json.
+{"text": "bonjour mesdames et messieurs", "start": 0.00, "rate": 3.2}
+{"text": "attention", "start": 1.60, "end": 2.15}
+{"text": "le train a destination de Lyon", "start": 2.60, "rate": 3.6}
+{"text": "depart voie deux", "start": 4.55, "rate": 3.0}
+{"text": "est retarde de quinze minutes", "start": 6.20, "rate": 3.8}
+{"text": "euh donc le train de Paris", "start": 7.90, "rate": 4.2}
+{"text": "en provenance de Marseille", "start": 9.50, "rate": 3.5}
+{"text": "est annule", "start": 10.90, "rate": 2.8}
+{"text": "eloignez-vous de la bordure du quai", "start": 12.10, "rate": 4.0}
+{"text": "excusez-nous pour la gene occasionnee", "start": 14.00, "rate": 4.4}
+{"text": "merci", "start": 15.70, "end": 16.20}
